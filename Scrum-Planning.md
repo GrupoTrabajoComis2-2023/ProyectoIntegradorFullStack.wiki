@@ -3,11 +3,11 @@ Welcome to the ProyectoIntegradorFullStack wiki!
 # Scrum Planning realizada el dia 29/08/2023
 
 Participantes:
+* Stefani Montes (Scrum Master)
 * Alexis Neira
 * Valeria Meneses
 * Milena Gimenez
 * Natalia Finetti
-* Stefani Montes
 * Karen Maldonado
 * Alex Morassut
 * Ignacio Jimenez
