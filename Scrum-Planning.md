@@ -7,10 +7,11 @@ Participantes:
 * Alexis Neira
 * Valeria Meneses
 * Milena Gimenez
-* Natalia Finetti
 * Karen Maldonado
 * Alex Morassut
-* Ignacio Jimenez
+* Ignacio Jimenez (no participa)
+* Natalia Finetti (no participa)
+
 
 
 
