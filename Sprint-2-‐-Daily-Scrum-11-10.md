@@ -1,0 +1,1 @@
+Se realiza ceremonia de 15 minutos donde cada miembro del equipo comparte su progreso respecto a las tareas asignadas. Se revisan puntos positivos, negativos y planes de acción para solventar las mejoras. 
