@@ -7,4 +7,4 @@ Integrantes actuales:
 - Valeria Meneses: Desarrollador Frontend
 - Ignacio Jimenez:  Desarrollador Backend
 
-Tablero Kanban: <a>https://github.com/orgs/GrupoTrabajoComis2-2023/projects/2</a>
+[Tablero Kanban](https://github.com/orgs/GrupoTrabajoComis2-2023/projects/2)
