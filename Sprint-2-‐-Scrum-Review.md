@@ -1,0 +1,1 @@
+Realizamos una ceremonia de 10 minutos en donde se presentó cada miembro del equipo para demostrar el trabajo realizado completado, comentar inconvenientes en el desarrollo y soluciones. Se realizan ajustes en el backlog para la próxima entrega.
