@@ -1,0 +1,1 @@
+Se define Scrum Master a Milena Gimenez. Se identifican elementos del backlog para comenzar a desarrollar. Se establecen las metas y se distribuyen las tareas entre los miembros del equipo. 
