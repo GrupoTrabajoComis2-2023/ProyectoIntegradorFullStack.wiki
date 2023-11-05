@@ -1,0 +1,1 @@
+Se realiza ceremonia con todos los miembros del equipo sobre los aspectos positivos y negativos que aparecieron en el desarrollo del proyecto. Se identifican acciones para la mejora en la próxima entrega.
